@@ -1,0 +1,10 @@
+2026-06-08 11:22:57,967  INFO  === Recon Automation Script Started ===
+2026-06-08 11:22:58,044  INFO  Subscription rows: 8
+2026-06-08 11:22:58,045  INFO  Recon rows       : 24
+2026-06-08 11:22:58,045  INFO  Schema validation passed.
+2026-06-08 11:22:58,063  INFO  Active subscriptions : 8
+2026-06-08 11:22:58,063  INFO  Recon rows after filter: 24
+2026-06-08 11:22:58,077  INFO  Matched rows  : 24
+2026-06-08 11:22:58,077  INFO  Unmatched rows: 0
+2026-06-08 11:22:58,100  INFO  Rows after grouping: 24
+2026-06-08 11:22:58,115  INFO  Pivot table shape: (8, 13)

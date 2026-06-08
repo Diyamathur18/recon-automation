@@ -1,0 +1,16 @@
+2026-06-08 11:15:49,586  INFO  === Recon Automation Script Started ===
+2026-06-08 11:15:49,649  INFO  Subscription File rows loaded : 8
+2026-06-08 11:15:49,650  INFO  Recon File rows loaded        : 24
+2026-06-08 11:15:49,650  INFO  Schema validation passed for both files.
+2026-06-08 11:15:49,652  INFO  Active subscriptions after filter: 8
+2026-06-08 11:15:49,657  INFO  Recon rows after charge type filter: 24
+2026-06-08 11:15:49,673  INFO  Matched rows   : 24
+2026-06-08 11:15:49,673  INFO  Unmatched rows : 0
+2026-06-08 11:15:49,686  INFO  Rows computed and ready for output: 24
+2026-06-08 11:15:49,692  INFO  Output file does not exist. Creating new file.
+2026-06-08 11:15:49,752  INFO  === Run Complete ===
+2026-06-08 11:15:49,752  INFO  Rows appended to output : 24
+2026-06-08 11:15:49,752  INFO  Duplicate rows skipped  : 0
+2026-06-08 11:15:49,752  INFO  Output saved to         : output\recon_master_output.xlsx
+2026-06-08 11:15:49,753  INFO  Log saved to            : logs\run_log_2026-06-08_111549.txt
+2026-06-08 11:15:49,753  INFO  ====================

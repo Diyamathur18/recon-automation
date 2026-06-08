@@ -1,0 +1,13 @@
+2026-06-08 11:24:47,491  INFO  === Recon Automation Script Started ===
+2026-06-08 11:24:47,534  INFO  Subscription rows: 8
+2026-06-08 11:24:47,535  INFO  Recon rows       : 24
+2026-06-08 11:24:47,536  INFO  Schema validation passed.
+2026-06-08 11:24:47,545  INFO  Active subscriptions : 8
+2026-06-08 11:24:47,545  INFO  Recon rows after filter: 24
+2026-06-08 11:24:47,553  INFO  Matched rows  : 24
+2026-06-08 11:24:47,554  INFO  Unmatched rows: 0
+2026-06-08 11:24:47,583  INFO  Rows after grouping: 24
+2026-06-08 11:24:47,604  INFO  Pivot table shape: (8, 13)
+2026-06-08 11:24:47,677  INFO  === Run Complete ===
+2026-06-08 11:24:47,677  INFO  Output saved to : output\recon_master_output.xlsx
+2026-06-08 11:24:47,678  INFO  Log saved to    : logs\run_log_2026-06-08_112447.txt
